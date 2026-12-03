@@ -76,4 +76,4 @@ if __name__ == "__main__":
     app.add_handler(CallbackQueryHandler(button_handler))
     app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, handle_amount))
     print("Bot running...")
-  app.run_polling()
+    app.run_polling()
